@@ -1,16 +1,5 @@
 {
   "v": 1,
-  "updatedAt": 1796997959616,
-  "promos": {
-    "FITSTEST": {
-      "v": 1,
-      "id": "alias:FITSTEST",
-      "kind": "lux",
-      "amount": 1234,
-      "createdAt": 1796997563367,
-      "expiresAt": null,
-      "maxUses": null,
-      "name": "Тестовый код"
-    }
-  }
+  "updatedAt": 1796998011401,
+  "promos": {}
 }
