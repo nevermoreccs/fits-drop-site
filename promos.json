@@ -1,5 +1,15 @@
 {
   "v": 1,
-  "updatedAt": 1796998011401,
-  "promos": {}
+  "updatedAt": 1797109017249,
+  "promos": {
+    "FITSUX": {
+      "v": 1,
+      "id": "alias:FITSUX",
+      "kind": "lux",
+      "amount": 5000,
+      "createdAt": 1797108847980,
+      "expiresAt": 1797713647979,
+      "maxUses": 100
+    }
+  }
 }
