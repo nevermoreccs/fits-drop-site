@@ -1,15 +1,5 @@
 {
   "v": 1,
-  "updatedAt": 1797110029999,
-  "promos": {
-    "TEST": {
-      "v": 1,
-      "id": "alias:TEST",
-      "kind": "lux",
-      "amount": 5000,
-      "createdAt": 1797110029726,
-      "expiresAt": 1797110449726,
-      "maxUses": 100
-    }
-  }
+  "updatedAt": 1797151140984,
+  "promos": {}
 }
